@@ -1,0 +1,486 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Database | Train Tuber</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #222;
+        }
+
+        /* HEADER */
+
+        header {
+            background-color: #ffffff;
+            padding: 20px 5%;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+        }
+
+        .brand h1 {
+            font-size: 28px;
+            letter-spacing: 1px;
+        }
+
+        .brand p {
+            font-size: 14px;
+            color: #666;
+            margin-top: 5px;
+        }
+
+        /* NAVIGATION */
+
+        nav {
+            background-color: #333;
+            padding: 14px 5%;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        nav ul li a:hover,
+        nav ul li a.active {
+            color: #ccc;
+        }
+
+        /* MAIN CONTENT */
+
+        main {
+            padding: 35px 5%;
+            min-height: 65vh;
+        }
+
+        .page-heading {
+            margin-bottom: 30px;
+        }
+
+        .page-heading h2 {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .page-heading p {
+            color: #666;
+            font-size: 15px;
+        }
+
+        /* CATEGORY SECTION */
+
+        .category-section {
+            margin-bottom: 45px;
+        }
+
+        .category-title {
+            font-size: 23px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #ddd;
+        }
+
+        .sub-title {
+            font-size: 18px;
+            margin: 25px 0 15px;
+            color: #444;
+        }
+
+        /* TILE GRID */
+
+        .tile-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        /* IMAGE TILES */
+
+        .category-tile {
+            position: relative;
+            height: 190px;
+            border-radius: 8px;
+            overflow: hidden;
+            background-color: #555;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: flex-end;
+            text-decoration: none;
+            transition: transform 0.3s ease;
+            isolation: isolate;
+        }
+
+        .category-tile:hover {
+            transform: translateY(-5px);
+        }
+
+        /* DARK OVERLAY */
+
+        .category-tile::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                to top,
+                rgba(0, 0, 0, 0.65),
+                rgba(0, 0, 0, 0.05)
+            );
+            z-index: -1;
+        }
+
+        /* BLURRED TEXT AREA */
+
+        .tile-text {
+            width: 100%;
+            padding: 16px;
+            text-align: center;
+            color: white;
+            background: rgba(0, 0, 0, 0.55);
+            backdrop-filter: blur(7px);
+            -webkit-backdrop-filter: blur(7px);
+            border-top: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .tile-text h3 {
+            font-size: 21px;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+
+        footer p + p {
+            margin-top: 6px;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 900px) {
+
+            .tile-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+        }
+
+        @media (max-width: 600px) {
+
+            .brand h1 {
+                font-size: 23px;
+            }
+
+            nav ul {
+                gap: 18px;
+            }
+
+            nav ul li a {
+                font-size: 14px;
+            }
+
+            .tile-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
+            }
+
+            .category-tile {
+                height: 150px;
+            }
+
+            .tile-text {
+                padding: 12px 5px;
+            }
+
+            .tile-text h3 {
+                font-size: 16px;
+            }
+
+            .page-heading h2 {
+                font-size: 24px;
+            }
+
+        }
+
+        @media (max-width: 360px) {
+
+            .tile-grid {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="header-content">
+
+            <img src="logo.png" alt="Train Tuber Logo" class="logo">
+
+            <div class="brand">
+                <h1>TRAIN TUBER</h1>
+                <p>Building Traincyclopedia For Indian Railways</p>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- NAVIGATION -->
+
+    <nav>
+
+        <ul>
+
+            <li><a href="index.html">Home</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="database.html" class="active">Database</a></li>
+            <li><a href="about.html">About</a></li>
+
+        </ul>
+
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+
+        <div class="page-heading">
+
+            <h2>Indian Railways Database</h2>
+
+            <p>
+                Explore locomotives, coaches and rolling stock
+                of Indian Railways.
+            </p>
+
+        </div>
+
+
+        <!-- LOCOMOTIVES -->
+
+        <section class="category-section">
+
+            <h2 class="category-title">Locomotives</h2>
+
+            <!-- POPULAR CATEGORIES -->
+
+            <h3 class="sub-title">Popular Categories</h3>
+
+            <div class="tile-grid">
+
+                <a href="#" class="category-tile"
+                   style="background-image: url('images/locomotives/WDP-4D.jpg');">
+                    <div class="tile-text">
+                        <h3>WDP-4D</h3>
+                    </div>
+                </a>
+
+                <a href="#" class="category-tile"
+                   style="background-image: url('images/locomotives/WAP-1.jpg');">
+                    <div class="tile-text">
+                        <h3>WAP-1</h3>
+                    </div>
+                </a>
+
+                <a href="#" class="category-tile"
+                   style="background-image: url('images/locomotives/WAP-4.jpg');">
+                    <div class="tile-text">
+                        <h3>WAP-4</h3>
+                    </div>
+                </a>
+
+                <a href="#" class="category-tile"
+                   style="background-image: url('images/locomotives/WAP-7.jpg');">
+                    <div class="tile-text">
+                        <h3>WAP-7</h3>
+                    </div>
+                </a>
+
+                <a href="#" class="category-tile"
+                   style="background-image: url('images/locomotives/WAG-7.jpg');">
+                    <div class="tile-text">
+                        <h3>WAG-7</h3>
+                    </div>
+                </a>
+
+                <a href="#" class="category-tile"
+                   style="background-image: url('images/locomotives/WAG-9.jpg');">
+                    <div class="tile-text">
+                        <h3>WAG-9</h3>
+                    </div>
+                </a>
+
+                <a href="#" class="category-tile"
+                   style="background-image: url('images/locomotives/WAG-12.jpg');">
+                    <div class="tile-text">
+                        <h3>WAG-12</h3>
+                    </div>
+                </a>
+
+            </div>
+
+
+            <!-- OTHER LOCOMOTIVES -->
+
+            <h3 class="sub-title">Other Locomotives</h3>
+
+            <div class="tile-grid">
+
+                <a href="#" class="category-tile"
+                   style="background-image: url('images/locomotives/WAG-5.jpg');">
+                    <div class="tile-text">
+                        <h3>WAG-5</h3>
+                    </div>
+                </a>
+
+                <a href="#" class="category-tile"
+                   style="background-image: url('images/locomotives/EF9K.jpg');">
+                    <div class="tile-text">
+                        <h3>EF9K</h3>
+                    </div>
+                </a>
+
+                <a href="#" class="category-tile"
+                   style="background-image: url('images/locomotives/EF12K.jpg');">
+                    <div class="tile-text">
+                        <h3>EF12K</h3>
+                    </div>
+                </a>
+
+                <a href="#" class="category-tile"
+                   style="background-image: url('images/locomotives/WDG-4G.jpg');">
+                    <div class="tile-text">
+                        <h3>WDG-4 (G)</h3>
+                    </div>
+                </a>
+
+                <a href="#" class="category-tile"
+                   style="background-image: url('images/locomotives/WDG-4D.jpg');">
+                    <div class="tile-text">
+                        <h3>WDG-4 (D)</h3>
+                    </div>
+                </a>
+
+                <a href="#" class="category-tile"
+                   style="background-image: url('images/locomotives/WDG-6G.jpg');">
+                    <div class="tile-text">
+                        <h3>WDG-6G</h3>
+                    </div>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- COACHES -->
+
+        <section class="category-section">
+
+            <h2 class="category-title">Coaches</h2>
+
+            <div class="tile-grid">
+
+                <a href="#" class="category-tile"
+                   style="background-image: url('images/coaches/ICF.jpg');">
+                    <div class="tile-text">
+                        <h3>ICF</h3>
+                    </div>
+                </a>
+
+                <a href="#" class="category-tile"
+                   style="background-image: url('images/coaches/LHB.jpg');">
+                    <div class="tile-text">
+                        <h3>LHB</h3>
+                    </div>
+                </a>
+
+                <a href="#" class="category-tile"
+                   style="background-image: url('images/coaches/Vande-Bharat.jpg');">
+                    <div class="tile-text">
+                        <h3>Vande Bharat</h3>
+                    </div>
+                </a>
+
+                <a href="#" class="category-tile"
+                   style="background-image: url('images/coaches/Amrit-Bharat.jpg');">
+                    <div class="tile-text">
+                        <h3>Amrit Bharat</h3>
+                    </div>
+                </a>
+
+                <a href="#" class="category-tile"
+                   style="background-image: url('images/coaches/Namo-Bharat.jpg');">
+                    <div class="tile-text">
+                        <h3>Namo Bharat</h3>
+                    </div>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>Copyright &copy; 2026 Train Tuber. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>
