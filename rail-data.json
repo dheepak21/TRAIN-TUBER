@@ -1,0 +1,938 @@
+[
+  {
+    "number": "12676",
+    "name": "Kovai Sf Exp",
+    "message": "Crossed Salem Jn at 17:40",
+    "ageAtCheck": "Updated 18min ago",
+    "checked": "2026-12-29T12:53:55.054Z",
+    "stops": [
+      {
+        "station": "Coimbatore Jn",
+        "scheduled": "15:15",
+        "day": 1,
+        "reported": "15:23",
+        "delay": "8min",
+        "platform": "3",
+        "halt": ""
+      },
+      {
+        "station": "Tiruppur",
+        "scheduled": "16:00",
+        "day": 1,
+        "reported": "16:04",
+        "delay": "4min",
+        "platform": "2",
+        "halt": "5min"
+      },
+      {
+        "station": "Erode Jn",
+        "scheduled": "16:45",
+        "day": 1,
+        "reported": "16:52",
+        "delay": "7min",
+        "platform": "4",
+        "halt": "5min"
+      },
+      {
+        "station": "Salem Jn",
+        "scheduled": "17:40",
+        "day": 1,
+        "reported": "17:40",
+        "delay": "On Time",
+        "platform": "5",
+        "halt": "3min"
+      },
+      {
+        "station": "Morappur",
+        "scheduled": "18:30",
+        "day": 1,
+        "reported": "18:35",
+        "delay": "5min",
+        "platform": "2",
+        "halt": "1min"
+      },
+      {
+        "station": "Jolarpettai",
+        "scheduled": "19:25",
+        "day": 1,
+        "reported": "19:29",
+        "delay": "1min",
+        "platform": "2",
+        "halt": "2min"
+      },
+      {
+        "station": "Ambur",
+        "scheduled": "19:52",
+        "day": 1,
+        "reported": "19:52",
+        "delay": "On Time",
+        "platform": "2",
+        "halt": "2min"
+      },
+      {
+        "station": "Katpadi Jn",
+        "scheduled": "20:32",
+        "day": 1,
+        "reported": "20:39",
+        "delay": "6min",
+        "platform": "2",
+        "halt": "2min"
+      },
+      {
+        "station": "Walajah Road Jn",
+        "scheduled": "20:52",
+        "day": 1,
+        "reported": "20:59",
+        "delay": "8min",
+        "platform": "2",
+        "halt": "2min"
+      },
+      {
+        "station": "Arakkonam Jn",
+        "scheduled": "21:25",
+        "day": 1,
+        "reported": "21:35",
+        "delay": "8min",
+        "platform": "5",
+        "halt": "2min"
+      },
+      {
+        "station": "Tiruvallur",
+        "scheduled": "21:50",
+        "day": 1,
+        "reported": "21:50",
+        "delay": "On Time",
+        "platform": "1",
+        "halt": "2min"
+      },
+      {
+        "station": "Perambur",
+        "scheduled": "22:10",
+        "day": 1,
+        "reported": "22:21",
+        "delay": "12min",
+        "platform": "1",
+        "halt": "2min"
+      },
+      {
+        "station": "Mgr Chennai Ctl",
+        "scheduled": "",
+        "day": null,
+        "reported": "",
+        "delay": "",
+        "platform": "4",
+        "halt": ""
+      }
+    ]
+  },
+  {
+    "number": "12675",
+    "name": "Kovai Sf Express",
+    "message": "Reached Coimbatore Jn at 13:56",
+    "ageAtCheck": "Updated 4hr 26min ago",
+    "checked": "2026-12-29T12:53:55.806Z",
+    "stops": [
+      {
+        "station": "Mgr Chennai Ctl",
+        "scheduled": "06:10",
+        "day": 1,
+        "reported": "06:23",
+        "delay": "13min",
+        "platform": "11",
+        "halt": ""
+      },
+      {
+        "station": "Tiruvallur",
+        "scheduled": "06:45",
+        "day": 1,
+        "reported": "07:06",
+        "delay": "21min",
+        "platform": "2",
+        "halt": "2min"
+      },
+      {
+        "station": "Arakkonam Jn",
+        "scheduled": "07:10",
+        "day": 1,
+        "reported": "07:32",
+        "delay": "22min",
+        "platform": "4",
+        "halt": "2min"
+      },
+      {
+        "station": "Walajah Road Jn",
+        "scheduled": "07:37",
+        "day": 1,
+        "reported": "08:01",
+        "delay": "24min",
+        "platform": "1",
+        "halt": "2min"
+      },
+      {
+        "station": "Katpadi Jn",
+        "scheduled": "08:05",
+        "day": 1,
+        "reported": "08:24",
+        "delay": "19min",
+        "platform": "1",
+        "halt": "2min"
+      },
+      {
+        "station": "Ambur",
+        "scheduled": "08:45",
+        "day": 1,
+        "reported": "09:03",
+        "delay": "18min",
+        "platform": "3",
+        "halt": "2min"
+      },
+      {
+        "station": "Jolarpettai",
+        "scheduled": "09:15",
+        "day": 1,
+        "reported": "09:27",
+        "delay": "12min",
+        "platform": "1",
+        "halt": "2min"
+      },
+      {
+        "station": "Morappur",
+        "scheduled": "10:00",
+        "day": 1,
+        "reported": "10:15",
+        "delay": "15min",
+        "platform": "3",
+        "halt": "1min"
+      },
+      {
+        "station": "Salem Jn",
+        "scheduled": "11:05",
+        "day": 1,
+        "reported": "11:16",
+        "delay": "11min",
+        "platform": "4",
+        "halt": "3min"
+      },
+      {
+        "station": "Erode Jn",
+        "scheduled": "12:05",
+        "day": 1,
+        "reported": "12:22",
+        "delay": "17min",
+        "platform": "2",
+        "halt": "5min"
+      },
+      {
+        "station": "Tiruppur",
+        "scheduled": "12:50",
+        "day": 1,
+        "reported": "13:14",
+        "delay": "24min",
+        "platform": "1",
+        "halt": "2min"
+      },
+      {
+        "station": "Coimbatore Jn",
+        "scheduled": "",
+        "day": null,
+        "reported": "",
+        "delay": "",
+        "platform": "3",
+        "halt": ""
+      }
+    ]
+  },
+  {
+    "number": "12674",
+    "name": "Cheran Sf Exp",
+    "message": "",
+    "ageAtCheck": "Updated 48min ago",
+    "checked": "2026-12-29T12:53:56.954Z",
+    "stops": [
+      {
+        "station": "Coimbatore Jn",
+        "scheduled": "22:50",
+        "day": 1,
+        "reported": "22:50",
+        "delay": "On Time",
+        "platform": "2",
+        "halt": ""
+      },
+      {
+        "station": "Tiruppur",
+        "scheduled": "23:35",
+        "day": 1,
+        "reported": "23:35",
+        "delay": "On Time",
+        "platform": "2",
+        "halt": "2min"
+      },
+      {
+        "station": "Erode Jn",
+        "scheduled": "00:30",
+        "day": 2,
+        "reported": "00:30",
+        "delay": "On Time",
+        "platform": "1",
+        "halt": "5min"
+      },
+      {
+        "station": "Salem Jn",
+        "scheduled": "01:25",
+        "day": 2,
+        "reported": "01:25",
+        "delay": "On Time",
+        "platform": "5",
+        "halt": "3min"
+      },
+      {
+        "station": "Jolarpettai",
+        "scheduled": "03:25",
+        "day": 2,
+        "reported": "03:25",
+        "delay": "On Time",
+        "platform": "2",
+        "halt": "2min"
+      },
+      {
+        "station": "Katpadi Jn",
+        "scheduled": "04:25",
+        "day": 2,
+        "reported": "04:25",
+        "delay": "On Time",
+        "platform": "2",
+        "halt": "2min"
+      },
+      {
+        "station": "Arakkonam Jn",
+        "scheduled": "05:15",
+        "day": 2,
+        "reported": "05:15",
+        "delay": "On Time",
+        "platform": "5",
+        "halt": "2min"
+      },
+      {
+        "station": "Perambur",
+        "scheduled": "06:10",
+        "day": 2,
+        "reported": "06:10",
+        "delay": "On Time",
+        "platform": "1",
+        "halt": "2min"
+      },
+      {
+        "station": "Mgr Chennai Ctl",
+        "scheduled": "",
+        "day": null,
+        "reported": "",
+        "delay": "",
+        "platform": "9",
+        "halt": ""
+      }
+    ]
+  },
+  {
+    "number": "12671",
+    "name": "Nilagiri Sf Exp",
+    "message": "",
+    "ageAtCheck": "Updated 1hr 4min ago",
+    "checked": "2026-12-29T12:53:57.779Z",
+    "stops": [
+      {
+        "station": "Mgr Chennai Ctl",
+        "scheduled": "21:05",
+        "day": 1,
+        "reported": "21:05",
+        "delay": "On Time",
+        "platform": "9",
+        "halt": ""
+      },
+      {
+        "station": "Arakkonam Jn",
+        "scheduled": "22:05",
+        "day": 1,
+        "reported": "22:05",
+        "delay": "On Time",
+        "platform": "4",
+        "halt": "2min"
+      },
+      {
+        "station": "Katpadi Jn",
+        "scheduled": "22:55",
+        "day": 1,
+        "reported": "22:55",
+        "delay": "On Time",
+        "platform": "1",
+        "halt": "2min"
+      },
+      {
+        "station": "Salem Jn",
+        "scheduled": "01:50",
+        "day": 2,
+        "reported": "01:50",
+        "delay": "On Time",
+        "platform": "4",
+        "halt": "3min"
+      },
+      {
+        "station": "Erode Jn",
+        "scheduled": "03:00",
+        "day": 2,
+        "reported": "03:00",
+        "delay": "On Time",
+        "platform": "2",
+        "halt": "5min"
+      },
+      {
+        "station": "Tiruppur",
+        "scheduled": "03:45",
+        "day": 2,
+        "reported": "03:45",
+        "delay": "On Time",
+        "platform": "1",
+        "halt": "2min"
+      },
+      {
+        "station": "Coimbatore Nrth",
+        "scheduled": "04:30",
+        "day": 2,
+        "reported": "04:30",
+        "delay": "On Time",
+        "platform": "2",
+        "halt": "1min"
+      },
+      {
+        "station": "Coimbatore Jn",
+        "scheduled": "05:20",
+        "day": 2,
+        "reported": "05:20",
+        "delay": "On Time",
+        "platform": "3",
+        "halt": "10min"
+      },
+      {
+        "station": "Metupalaiyam",
+        "scheduled": "",
+        "day": null,
+        "reported": "",
+        "delay": "",
+        "platform": "2",
+        "halt": ""
+      }
+    ]
+  },
+  {
+    "number": "06034",
+    "name": "Ptj Cgl Special",
+    "message": "",
+    "ageAtCheck": "Updated 32min ago",
+    "checked": "2026-12-29T12:53:58.745Z",
+    "stops": [
+      {
+        "station": "Podanur Jn",
+        "scheduled": "14:30",
+        "day": 1,
+        "reported": "14:30",
+        "delay": "On Time",
+        "platform": "1",
+        "halt": ""
+      },
+      {
+        "station": "Coimbatore Jn",
+        "scheduled": "14:45",
+        "day": 1,
+        "reported": "14:45",
+        "delay": "On Time",
+        "platform": "",
+        "halt": "3min"
+      },
+      {
+        "station": "Tiruppur",
+        "scheduled": "15:12",
+        "day": 1,
+        "reported": "15:12",
+        "delay": "On Time",
+        "platform": "2",
+        "halt": "2min"
+      },
+      {
+        "station": "Erode Jn",
+        "scheduled": "16:00",
+        "day": 1,
+        "reported": "16:00",
+        "delay": "On Time",
+        "platform": "1",
+        "halt": "5min"
+      },
+      {
+        "station": "Karur",
+        "scheduled": "17:10",
+        "day": 1,
+        "reported": "17:10",
+        "delay": "On Time",
+        "platform": "",
+        "halt": "2min"
+      },
+      {
+        "station": "Tiruchchirapali",
+        "scheduled": "20:10",
+        "day": 1,
+        "reported": "20:10",
+        "delay": "On Time",
+        "platform": "",
+        "halt": "10min"
+      },
+      {
+        "station": "Srirangam",
+        "scheduled": "20:34",
+        "day": 1,
+        "reported": "20:34",
+        "delay": "On Time",
+        "platform": "",
+        "halt": "2min"
+      },
+      {
+        "station": "Ariyalur",
+        "scheduled": "21:15",
+        "day": 1,
+        "reported": "21:15",
+        "delay": "On Time",
+        "platform": "",
+        "halt": "1min"
+      },
+      {
+        "station": "Vridhachalam Jn",
+        "scheduled": "22:20",
+        "day": 1,
+        "reported": "22:20",
+        "delay": "On Time",
+        "platform": "",
+        "halt": "2min"
+      },
+      {
+        "station": "Villupuram Jn",
+        "scheduled": "00:35",
+        "day": 2,
+        "reported": "00:35",
+        "delay": "On Time",
+        "platform": "",
+        "halt": "10min"
+      },
+      {
+        "station": "Melmaruvattur",
+        "scheduled": "01:30",
+        "day": 2,
+        "reported": "01:30",
+        "delay": "On Time",
+        "platform": "",
+        "halt": "5min"
+      },
+      {
+        "station": "Chengalpattu",
+        "scheduled": "",
+        "day": null,
+        "reported": "",
+        "delay": "",
+        "platform": "",
+        "halt": ""
+      }
+    ]
+  },
+  {
+    "number": "12626",
+    "name": "Kerala Sf Exp",
+    "message": "",
+    "ageAtCheck": "Updated 1hr 12min ago",
+    "checked": "2026-12-29T12:53:59.717Z",
+    "stops": [
+      {
+        "station": "New Delhi",
+        "scheduled": "20:10",
+        "day": 1,
+        "reported": "20:10",
+        "delay": "On Time",
+        "platform": "3",
+        "halt": ""
+      },
+      {
+        "station": "Mathura Jn",
+        "scheduled": "21:40",
+        "day": 1,
+        "reported": "21:40",
+        "delay": "On Time",
+        "platform": "1",
+        "halt": "2min"
+      },
+      {
+        "station": "Agra Cantt",
+        "scheduled": "22:30",
+        "day": 1,
+        "reported": "22:30",
+        "delay": "On Time",
+        "platform": "2",
+        "halt": "5min"
+      },
+      {
+        "station": "Gwalior",
+        "scheduled": "00:05",
+        "day": 2,
+        "reported": "00:05",
+        "delay": "On Time",
+        "platform": "1",
+        "halt": "2min"
+      },
+      {
+        "station": "V Lakshmibai Jhansi Jhs",
+        "scheduled": "01:38",
+        "day": 2,
+        "reported": "01:38",
+        "delay": "On Time",
+        "platform": "3",
+        "halt": "8min"
+      },
+      {
+        "station": "Bina Jn",
+        "scheduled": "03:40",
+        "day": 2,
+        "reported": "03:40",
+        "delay": "On Time",
+        "platform": "3",
+        "halt": "5min"
+      },
+      {
+        "station": "Bhopal Jn",
+        "scheduled": "05:25",
+        "day": 2,
+        "reported": "05:25",
+        "delay": "On Time",
+        "platform": "1",
+        "halt": "5min"
+      },
+      {
+        "station": "Itarsi Jn",
+        "scheduled": "07:15",
+        "day": 2,
+        "reported": "07:15",
+        "delay": "On Time",
+        "platform": "3",
+        "halt": "10min"
+      },
+      {
+        "station": "Nagpur",
+        "scheduled": "11:50",
+        "day": 2,
+        "reported": "11:50",
+        "delay": "On Time",
+        "platform": "2",
+        "halt": "5min"
+      },
+      {
+        "station": "Sevagram",
+        "scheduled": "12:45",
+        "day": 2,
+        "reported": "12:45",
+        "delay": "On Time",
+        "platform": "4",
+        "halt": "2min"
+      },
+      {
+        "station": "Chandrapur",
+        "scheduled": "14:15",
+        "day": 2,
+        "reported": "14:15",
+        "delay": "On Time",
+        "platform": "1",
+        "halt": "2min"
+      },
+      {
+        "station": "Balharshah",
+        "scheduled": "15:15",
+        "day": 2,
+        "reported": "15:15",
+        "delay": "On Time",
+        "platform": "1",
+        "halt": "5min"
+      },
+      {
+        "station": "Sirpur Kagazngr",
+        "scheduled": "16:10",
+        "day": 2,
+        "reported": "16:10",
+        "delay": "On Time",
+        "platform": "2",
+        "halt": "1min"
+      },
+      {
+        "station": "Ramagundam",
+        "scheduled": "17:00",
+        "day": 2,
+        "reported": "17:00",
+        "delay": "On Time",
+        "platform": "2",
+        "halt": "1min"
+      },
+      {
+        "station": "Warangal",
+        "scheduled": "18:30",
+        "day": 2,
+        "reported": "18:30",
+        "delay": "On Time",
+        "platform": "1",
+        "halt": "2min"
+      },
+      {
+        "station": "Vijayawada Jn",
+        "scheduled": "22:25",
+        "day": 2,
+        "reported": "22:25",
+        "delay": "On Time",
+        "platform": "9",
+        "halt": "10min"
+      },
+      {
+        "station": "Nellore",
+        "scheduled": "01:55",
+        "day": 3,
+        "reported": "01:55",
+        "delay": "On Time",
+        "platform": "4",
+        "halt": "2min"
+      },
+      {
+        "station": "Gudur Jn",
+        "scheduled": "02:35",
+        "day": 3,
+        "reported": "02:35",
+        "delay": "On Time",
+        "platform": "1",
+        "halt": "2min"
+      },
+      {
+        "station": "Renigunta Jn",
+        "scheduled": "04:10",
+        "day": 3,
+        "reported": "04:10",
+        "delay": "On Time",
+        "platform": "3",
+        "halt": "10min"
+      },
+      {
+        "station": "Tirupati",
+        "scheduled": "04:40",
+        "day": 3,
+        "reported": "04:40",
+        "delay": "On Time",
+        "platform": "2",
+        "halt": "5min"
+      },
+      {
+        "station": "Chittoor",
+        "scheduled": "05:55",
+        "day": 3,
+        "reported": "05:55",
+        "delay": "On Time",
+        "platform": "2",
+        "halt": "2min"
+      },
+      {
+        "station": "Katpadi Jn",
+        "scheduled": "06:50",
+        "day": 3,
+        "reported": "06:50",
+        "delay": "On Time",
+        "platform": "5",
+        "halt": "5min"
+      },
+      {
+        "station": "Jolarpettai",
+        "scheduled": "08:10",
+        "day": 3,
+        "reported": "08:10",
+        "delay": "On Time",
+        "platform": "1",
+        "halt": "5min"
+      },
+      {
+        "station": "Salem Jn",
+        "scheduled": "09:40",
+        "day": 3,
+        "reported": "09:40",
+        "delay": "On Time",
+        "platform": "4",
+        "halt": "3min"
+      },
+      {
+        "station": "Erode Jn",
+        "scheduled": "10:55",
+        "day": 3,
+        "reported": "10:55",
+        "delay": "On Time",
+        "platform": "2",
+        "halt": "10min"
+      },
+      {
+        "station": "Tiruppur",
+        "scheduled": "11:40",
+        "day": 3,
+        "reported": "11:40",
+        "delay": "On Time",
+        "platform": "1",
+        "halt": "2min"
+      },
+      {
+        "station": "Coimbatore Jn",
+        "scheduled": "12:35",
+        "day": 3,
+        "reported": "12:35",
+        "delay": "On Time",
+        "platform": "1",
+        "halt": "5min"
+      },
+      {
+        "station": "Palakkad Jn",
+        "scheduled": "13:55",
+        "day": 3,
+        "reported": "13:55",
+        "delay": "On Time",
+        "platform": "3",
+        "halt": "3min"
+      },
+      {
+        "station": "Ottappalam",
+        "scheduled": "14:20",
+        "day": 3,
+        "reported": "14:20",
+        "delay": "On Time",
+        "platform": "2",
+        "halt": "1min"
+      },
+      {
+        "station": "Thrisur",
+        "scheduled": "15:23",
+        "day": 3,
+        "reported": "15:23",
+        "delay": "On Time",
+        "platform": "1",
+        "halt": "2min"
+      },
+      {
+        "station": "Aluva",
+        "scheduled": "16:10",
+        "day": 3,
+        "reported": "16:10",
+        "delay": "On Time",
+        "platform": "1",
+        "halt": "2min"
+      },
+      {
+        "station": "Ernakulam Town",
+        "scheduled": "16:35",
+        "day": 3,
+        "reported": "16:35",
+        "delay": "On Time",
+        "platform": "2",
+        "halt": "5min"
+      },
+      {
+        "station": "Vaikom",
+        "scheduled": "17:15",
+        "day": 3,
+        "reported": "17:15",
+        "delay": "On Time",
+        "platform": "2",
+        "halt": "1min"
+      },
+      {
+        "station": "Kottayam",
+        "scheduled": "17:55",
+        "day": 3,
+        "reported": "17:55",
+        "delay": "On Time",
+        "platform": "2",
+        "halt": "3min"
+      },
+      {
+        "station": "Changanaseri",
+        "scheduled": "18:14",
+        "day": 3,
+        "reported": "18:14",
+        "delay": "On Time",
+        "platform": "3",
+        "halt": "1min"
+      },
+      {
+        "station": "Tiruvalla",
+        "scheduled": "18:24",
+        "day": 3,
+        "reported": "18:24",
+        "delay": "On Time",
+        "platform": "3",
+        "halt": "1min"
+      },
+      {
+        "station": "Chengannur",
+        "scheduled": "18:37",
+        "day": 3,
+        "reported": "18:37",
+        "delay": "On Time",
+        "platform": "1",
+        "halt": "2min"
+      },
+      {
+        "station": "Mavelikara",
+        "scheduled": "18:50",
+        "day": 3,
+        "reported": "18:50",
+        "delay": "On Time",
+        "platform": "3",
+        "halt": "1min"
+      },
+      {
+        "station": "Kayankulam Jn",
+        "scheduled": "19:20",
+        "day": 3,
+        "reported": "19:20",
+        "delay": "On Time",
+        "platform": "4",
+        "halt": "2min"
+      },
+      {
+        "station": "Kollam Jn",
+        "scheduled": "20:02",
+        "day": 3,
+        "reported": "20:02",
+        "delay": "On Time",
+        "platform": "1",
+        "halt": "2min"
+      },
+      {
+        "station": "Varkalasivagiri",
+        "scheduled": "20:23",
+        "day": 3,
+        "reported": "20:23",
+        "delay": "On Time",
+        "platform": "2",
+        "halt": "1min"
+      },
+      {
+        "station": "Trivandrum Pett",
+        "scheduled": "21:00",
+        "day": 3,
+        "reported": "21:00",
+        "delay": "On Time",
+        "platform": "1",
+        "halt": "1min"
+      },
+      {
+        "station": "Trivandrum Cntl",
+        "scheduled": "",
+        "day": null,
+        "reported": "",
+        "delay": "",
+        "platform": "3",
+        "halt": ""
+      }
+    ]
+  }
+]
