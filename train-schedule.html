@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Train schedules | Train Tuber • Indian Railways Guide</title>
+<link rel="stylesheet" href="style.css"></head>
+<body><header><div><a class="brand" href="index.html"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#cf421f"/><path stroke="white" stroke-width="3" fill="none" d="M10 33l5-6m15 6-5-6M11 17h18M20 8v9"/><rect x="10" y="7" width="20" height="20" rx="4" stroke="white" stroke-width="3" fill="none"/><path stroke="white" stroke-width="3" d="M14 22h3m6 0h3"/></svg>Train Tuber</a><nav><a href="index.html">Home</a><a href="train-schedule.html" aria-current="page">Train schedules</a><a href="video.html">Video</a><a href="database.html">Database</a></nav></div></header>
+
+<main>
+<h1>Train schedules</h1><form action="train-schedule.html"><input type="search" id="search" name="q" aria-label="Train number, name or station" placeholder="Train number, name or station"><button>Search →</button></form><p id="scope">Search the six featured services by number, name or station.</p>
+<div class="feed">
+  <span id="asof" role="status">Checking train times…</span>
+  <button type="button" class="refresh">Refresh</button>
+</div>
+<div id="results" aria-live="polite"></div>
+<p class="source">Times in IST from <a href="https://rappid.in/">Rappid</a>. Reports may be delayed. Confirm with <a href="https://enquiry.indianrail.gov.in/mntes/">Indian Railways →</a></p>
+<dialog aria-labelledby="title">
+  <div class="sheet">
+    <button type="button" id="close" aria-label="Close">×</button>
+    <strong id="number"></strong>
+    <h2 id="title"></h2>
+    <p id="report" aria-live="polite"></p>
+    <p id="stamp"></p>
+    <table>
+      <thead><tr><th>Station</th><th>Plan</th><th>Report</th><th>Delay</th><th><abbr title="Platform">PF</abbr></th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <p id="caption"></p>
+    <button type="button" class="refresh">Refresh</button>
+    <a href="https://enquiry.indianrail.gov.in/mntes/">Check Indian Railways →</a>
+  </div>
+</dialog>
+<script src="trains.js" defer></script>
+</main>
+<footer>© 2026 Train Tuber · Independent Indian Railways guide</footer>
+</body></html>
