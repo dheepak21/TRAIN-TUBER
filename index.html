@@ -1,231 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home | Train Tuber • Indian Railways Guide</title>
+<link rel="stylesheet" href="style.css"></head>
+<body><header><div><a class="brand" href="index.html"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#cf421f"/><path stroke="white" stroke-width="3" fill="none" d="M10 33l5-6m15 6-5-6M11 17h18M20 8v9"/><rect x="10" y="7" width="20" height="20" rx="4" stroke="white" stroke-width="3" fill="none"/><path stroke="white" stroke-width="3" d="M14 22h3m6 0h3"/></svg>Train Tuber</a><nav><a href="index.html" aria-current="page">Home</a><a href="train-schedule.html">Train schedules</a><a href="video.html">Video</a><a href="database.html">Database</a></nav></div></header>
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Train Tuber | Building Traincyclopedia For Indian Railways</title>
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-            color: #222;
-        }
-
-        /* Header */
-        header {
-            background-color: #ffffff;
-            padding: 20px 5%;
-            border-bottom: 1px solid #ddd;
-        }
-
-        .header-content {
-            display: flex;
-            align-items: center;
-            gap: 15px;
-        }
-
-        .logo {
-            width: 65px;
-            height: 65px;
-            object-fit: contain;
-        }
-
-        .brand h1 {
-            font-size: 28px;
-            letter-spacing: 1px;
-        }
-
-        .brand p {
-            font-size: 14px;
-            color: #666;
-            margin-top: 5px;
-        }
-
-        /* Navigation */
-        nav {
-            background-color: #333;
-            padding: 14px 5%;
-        }
-
-        nav ul {
-            list-style: none;
-            display: flex;
-            gap: 30px;
-            flex-wrap: wrap;
-        }
-
-        nav ul li a {
-            color: white;
-            text-decoration: none;
-            font-size: 15px;
-        }
-
-        nav ul li a:hover {
-            color: #ccc;
-        }
-
-        /* Main Content */
-        main {
-            padding: 30px 5%;
-            min-height: 65vh;
-        }
-
-        .section-title {
-            font-size: 23px;
-            margin-bottom: 20px;
-        }
-
-        /* News Tiles */
-        .news-container {
-            display: flex;
-            gap: 20px;
-            overflow-x: auto;
-            padding-bottom: 15px;
-            scroll-behavior: smooth;
-        }
-
-        .news-tile {
-            min-width: 260px;
-            max-width: 260px;
-            background-color: white;
-            border: 1px solid #ddd;
-            border-radius: 6px;
-            padding: 20px;
-            min-height: 160px;
-        }
-
-        .news-tile h3 {
-            font-size: 17px;
-            margin-bottom: 10px;
-        }
-
-        .news-tile p {
-            font-size: 14px;
-            color: #666;
-            line-height: 1.5;
-        }
-
-        .news-container::-webkit-scrollbar {
-            height: 7px;
-        }
-
-        .news-container::-webkit-scrollbar-thumb {
-            background-color: #aaa;
-            border-radius: 10px;
-        }
-
-        /* Footer */
-        footer {
-            background-color: #333;
-            color: white;
-            text-align: center;
-            padding: 20px;
-            font-size: 14px;
-        }
-
-        /* Mobile Responsive */
-        @media (max-width: 600px) {
-            .brand h1 {
-                font-size: 23px;
-            }
-
-            nav ul {
-                gap: 18px;
-            }
-
-            nav ul li a {
-                font-size: 14px;
-            }
-
-            .news-tile {
-                min-width: 230px;
-                max-width: 230px;
-            }
-        }
-    </style>
-</head>
-
-<body>
-
-    <!-- Header -->
-    <header>
-        <div class="header-content">
-
-            <!-- Replace logo.png with your actual logo -->
-            <img src="logo.png" alt="Train Tuber Logo" class="logo">
-
-            <div class="brand">
-                <h1>TRAIN TUBER</h1>
-                <p>Building Traincyclopedia For Indian Railways</p>
-            </div>
-
-        </div>
-    </header>
-
-    <!-- Navigation Bar -->
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="news.html">News</a></li>
-            <li><a href="gallery.html">Gallery</a></li>
-            <li><a href="database.html">Database</a></li>
-            <li><a href="about.html">About</a></li>
-        </ul>
-    </nav>
-
-    <!-- Main Content -->
-    <main>
-
-        <!-- Latest News -->
-        <section class="news-section">
-
-            <h2 class="section-title">Latest Railway News</h2>
-
-            <div class="news-container">
-
-                <div class="news-tile">
-                    <h3>Railway News 01</h3>
-                    <p>Latest Indian Railways news and announcements will appear here.</p>
-                </div>
-
-                <div class="news-tile">
-                    <h3>Railway News 02</h3>
-                    <p>Updates about new trains, services and railway developments.</p>
-                </div>
-
-                <div class="news-tile">
-                    <h3>Railway News 03</h3>
-                    <p>Explore the latest railway projects and infrastructure updates.</p>
-                </div>
-
-                <div class="news-tile">
-                    <h3>Railway News 04</h3>
-                    <p>Important railway announcements and operational updates.</p>
-                </div>
-
-                <div class="news-tile">
-                    <h3>Railway News 05</h3>
-                    <p>Discover more interesting updates from Indian Railways.</p>
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer>
-        <p>Copyright &copy; 2026 Train Tuber | All Rights Reserved</p>
-    </footer>
-
-</body>
-</html>
+<main>
+<section class="hero"><article><strong>Indian Railways guide</strong><h1>Explore India<br>by rail<span>.</span></h1><form action="train-schedule.html"><input type="search" name="q" aria-label="Train number, name or station" placeholder="Train number, name or station"><button>Search →</button></form><p>Try <a href="train-schedule.html?q=12675">12675</a> or <a href="train-schedule.html?q=Salem">Salem</a></p></article></section>
+<div class="heading"><h2>Train schedules</h2><a href="train-schedule.html">View all →</a></div>
+<div class="feed">
+  <span id="asof" role="status">Checking train times…</span>
+  <button type="button" class="refresh">Refresh</button>
+</div>
+<div id="results" aria-live="polite"></div>
+<p class="source">Times in IST from <a href="https://rappid.in/">Rappid</a>. Reports may be delayed. Confirm with <a href="https://enquiry.indianrail.gov.in/mntes/">Indian Railways →</a></p>
+<dialog aria-labelledby="title">
+  <div class="sheet">
+    <button type="button" id="close" aria-label="Close">×</button>
+    <strong id="number"></strong>
+    <h2 id="title"></h2>
+    <p id="report" aria-live="polite"></p>
+    <p id="stamp"></p>
+    <table>
+      <thead><tr><th>Station</th><th>Plan</th><th>Report</th><th>Delay</th><th><abbr title="Platform">PF</abbr></th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <p id="caption"></p>
+    <button type="button" class="refresh">Refresh</button>
+    <a href="https://enquiry.indianrail.gov.in/mntes/">Check Indian Railways →</a>
+  </div>
+</dialog>
+<script src="trains.js" defer></script>
+<div class="heading"><h2>Video</h2><a href="video.html">All videos →</a></div>
+<div id="features">
+<a class="feature" href="video.html#kerala-express" >
+  <div class="cover kerala-express"><img loading="lazy" src="https://i.ytimg.com/vi/BQhfYPrWyxg/hqdefault.jpg" alt="" onerror="this.remove()"><span class="play" aria-hidden="true"></span></div>
+  <div class="copy"><strong>WAP-7 · Kerala Express</strong><h3>The locomotive behind the Kerala Express</h3><p>Look up at the roof, then down at the wheels. Two details tell the story of this Erode WAP-7.</p><span>Read and watch →</span></div>
+</a>
+<a class="feature" href="video.html#trichy-shunter" hidden>
+  <div class="cover trichy-shunter"><img loading="lazy" src="https://i.ytimg.com/vi/h1xthOzyvno/hqdefault.jpg" alt="" onerror="this.remove()"><span class="play" aria-hidden="true"></span></div>
+  <div class="copy"><strong>WDS-6 · Tiruchirappalli Junction</strong><h3>Why a shunter sounds different</h3><p>A 50-second listen to the diesel at work in Tiruchirappalli Junction.</p><span>Read and watch →</span></div>
+</a>
+</div>
+<script src="video.js" defer></script>
+</main>
+<footer>© 2026 Train Tuber · Independent Indian Railways guide</footer>
+</body></html>
