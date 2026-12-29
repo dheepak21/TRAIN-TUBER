@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs>
+ <pattern id="fence" width="58" height="60" patternUnits="userSpaceOnUse"><path d="M0 0v60M0 4h58" stroke="#f9da8d" stroke-width="6"/></pattern>
+ <pattern id="vents" width="8" height="10" patternUnits="userSpaceOnUse"><path stroke="#173645" stroke-width="4" d="M0 0v10"/></pattern>
+ <g id="w"><rect x="-29" y="-15" width="58" height="21" fill="#102131"/><circle r="26" fill="#0b2430"/><circle r="17" fill="#54626a"/><circle r="11" fill="#1c333c"/></g>
+</defs>
+<rect width="640" height="360" fill="#ffbc6c"/>
+<circle cx="485" cy="108" r="74" fill="#ffedbb"/>
+<path fill="#e37b45" d="M0 180l100-62 90 46 94-62 72 78 168-52 116 50v124H0"/>
+<path fill="#974d38" d="M0 191v-61l98-51v51l98-51v51l98-51v51l98-51v91l94-21v42l154-75v164H0"/>
+<g fill="#273f46"><path d="M103 139h580v101H103zM0 271h640v89H0zM508 158v-18l-19-57h-51v-8h130v8h-55l4 57v31"/>
+<path d="M582 230V62h7v168zm-8-168V31h23v31z"/></g>
+<circle cx="586" cy="44" r="6" fill="#ef4829"/>
+<path stroke="#ffdd96" stroke-width="4" d="M0 296h640M0 322h640M0 340h640"/>
+<path fill="#293843" d="M73 238h464v33H73z"/>
+<use href="#w" x="120" y="267"/><use href="#w" x="177" y="267"/><use href="#w" x="234" y="267"/>
+<use href="#w" x="377" y="267"/><use href="#w" x="434" y="267"/><use href="#w" x="491" y="267"/>
+<path fill="#142e38" d="M179 158v-37h26v37m9 0v-16h36v16m178-64V79h16v15"/>
+<path fill="#20818a" d="M75 230v-81h333V96h89v53h40v81z"/>
+<path fill="#fde2a5" d="M75 182h462v19H75zm333-85h89v54h-89z"/>
+<path fill="#152f3c" d="M399 88h105v11H399zm19 18h30v35h-30zm39 0h30v35h-30z"/>
+<path fill="url(#vents)" d="M90 155h64v62H90zm89 1h158v20H179z"/>
+<path fill="url(#fence)" d="M59 184h346v48H59zm436 0h57v48h-57z"/>
+<path fill="#eb552a" d="M50 229h508v19H50z"/>
+<path fill="#0b2430" d="M36 232h27v13H36zm514 0h26v13h-26z"/>
+<text x="450" y="196" font-family="Arial,sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#102e3a">36510</text>
+<path fill="#874b39" opacity=".44" d="M194 119q4-28-39-31T83 68L0 57V5q94 13 147 45t47 69"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs>
+<pattern id="windows" width="46" height="54" patternUnits="userSpaceOnUse"><rect width="46" height="54" fill="#c4482b"/><rect y="10" height="22" width="39" rx="4" fill="#143746"/><path fill="#426269" d="M4 13h28L4 29z"/></pattern>
+<pattern id="grille" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 1h10" stroke="#143746" stroke-width="4"/></pattern>
+<g id="palm" fill="#174b50"><path d="M0 0Q-3-80-32-162-6-122 8 0zM-32-161q-70 18-80-7 36 5 66-3-54-16-59-35 58 0 77 34 27-48 86-28-46 8-71 30 66-13 71 25-45-22-80-12 42 11 37 55-20-42-47-53-28 49-58 50z"/></g>
+</defs>
+<rect width="640" height="360" fill="#a5d5ce"/>
+<circle cx="193" cy="138" r="94" fill="#ffeaaf"/>
+<path fill="#69a5a0" d="M0 143l85-55 69 30 108-65 105 83 120-90 153 107v111H0"/>
+<path fill="#387c7e" d="M0 176l100-36 142 42 135-81 125 31 138-39v173H0"/>
+<use href="#palm" transform="translate(56 224) scale(.78)"/><use href="#palm" transform="translate(595 228) scale(.92)"/><use href="#palm" transform="translate(535 226) scale(.62)"/>
+<path fill="#195460" d="M0 197l206 39 304-7 130-45v176H0"/>
+<path fill="#133441" d="M0 266h640v25H0zM40 290h65v70H40zm232 0h65v70h-65zm232 0h65v70h-65z"/>
+<path fill="#ffc880" d="M0 269h640v4H0zm108 48h118v4H108zm234-15h142v4H342zm87 19h65v3h-65zm-300 25h129v4H129z"/>
+<path stroke="#163841" fill="none" d="M0 115h640M0 39l137 68 230-68 240 68 63-26M107 214V66m0 18h99l-99 21m-7 9h97m259 47 43-27-27-19h18m-40 0h24" stroke-width="4"/>
+<rect x="-10" y="164" width="390" height="97" fill="#e0cfac"/>
+<path fill="url(#windows)" d="M0 165h374v55H0"/>
+<path fill="#0d2f3e" d="M0 240h578v23H0zM355 158h205v-11H355zm215 75h24v14h-24z"/>
+<path fill="#faf1d4" d="M349 154h205l18 25v65H349z"/>
+<path fill="#df4f26" d="M349 211h224v13H349z"/>
+<path fill="#1c4350" d="M527 162h24l11 26h-35zm-170 0h21v32h-21z"/>
+<rect fill="url(#grille)" x="392" y="161" width="110" height="36"/>
+<text x="450" y="208" fill="#143a48" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="bold" letter-spacing="2">INDIAN RAILWAYS</text>
+</svg>
